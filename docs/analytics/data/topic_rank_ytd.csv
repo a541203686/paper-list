@@ -5,17 +5,17 @@ Reinforcement Learning,1916,3
 Image Generation,1015,4
 Anomaly Detection,472,5
 Graph Neural Networks,460,6
-Object Detection,430,7
-Classification,393,8
-Semantic Segmentation,377,9
+Object Detection,443,7
+Classification,402,8
+Semantic Segmentation,393,9
 Audio Processing,317,10
-Pose Estimation,230,11
-Scene Understanding,202,12
-Video Understanding,190,13
-Diffusion Models,166,14
-Depth Estimation,156,15
-Action Recognition,134,16
-Object Tracking,128,17
+Diffusion Models,251,11
+Pose Estimation,236,12
+Scene Understanding,199,13
+Video Understanding,190,14
+Object Tracking,154,15
+Depth Estimation,152,16
+Action Recognition,147,17
 Multimodal,109,18
-Optical Flow,87,19
-Neural Rendering,69,20
+Neural Rendering,103,19
+Optical Flow,86,20

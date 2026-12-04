@@ -1,11 +1,10 @@
 ## 语义分割 (Semantic Segmentation)
 
-总论文数: **2685**
+总论文数: **2684**
 
 ## 月度归档
 
-- [2026-12](Semantic_Segmentation/2026-12.md) (9 papers)
-- [2026-11](Semantic_Segmentation/2026-11.md) (8 papers)
+- [2026-12](Semantic_Segmentation/2026-12.md) (16 papers)
 - [2026-04](Semantic_Segmentation/2026-04.md) (99 papers)
 - [2026-03](Semantic_Segmentation/2026-03.md) (112 papers)
 - [2026-02](Semantic_Segmentation/2026-02.md) (81 papers)
