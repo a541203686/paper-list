@@ -1,14 +1,14 @@
 topic,count,rank
-Diffusion Models,85,1
-Video Understanding,72,2
-Image Generation,38,3
-Neural Rendering,34,4
-Object Tracking,26,5
-Semantic Segmentation,16,6
-Object Detection,13,7
-Action Recognition,13,8
-Scene Understanding,13,9
-Pose Estimation,11,10
-Classification,9,11
-Optical Flow,8,12
-Depth Estimation,6,13
+Diffusion Models,52,1
+Video Understanding,38,2
+Image Generation,18,3
+Neural Rendering,17,4
+Object Tracking,9,5
+Scene Understanding,9,6
+Object Detection,7,7
+Semantic Segmentation,7,8
+Pose Estimation,7,9
+Classification,5,10
+Action Recognition,5,11
+Optical Flow,3,12
+Depth Estimation,2,13
