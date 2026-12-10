@@ -137,7 +137,7 @@
   {
     "topic": "Action Recognition",
     "date": "2026-12",
-    "count": 5
+    "count": 8
   },
   {
     "topic": "Anomaly Detection",
@@ -957,7 +957,7 @@
   {
     "topic": "Image Generation",
     "date": "2026-12",
-    "count": 40
+    "count": 35
   },
   {
     "topic": "LLM",
@@ -1377,7 +1377,7 @@
   {
     "topic": "Object Detection",
     "date": "2026-12",
-    "count": 15
+    "count": 12
   },
   {
     "topic": "Object Tracking",
@@ -1517,7 +1517,7 @@
   {
     "topic": "Object Tracking",
     "date": "2026-12",
-    "count": 20
+    "count": 21
   },
   {
     "topic": "Optical Flow",
@@ -1797,7 +1797,7 @@
   {
     "topic": "Pose Estimation",
     "date": "2026-12",
-    "count": 10
+    "count": 6
   },
   {
     "topic": "Reinforcement Learning",
@@ -2067,7 +2067,7 @@
   {
     "topic": "Scene Understanding",
     "date": "2026-12",
-    "count": 10
+    "count": 13
   },
   {
     "topic": "Semantic Segmentation",
@@ -2337,6 +2337,6 @@
   {
     "topic": "Video Understanding",
     "date": "2026-12",
-    "count": 74
+    "count": 57
   }
 ]

@@ -16,7 +16,7 @@
   },
   {
     "topic": "Image Generation",
-    "count": 1017,
+    "count": 1012,
     "rank": 4
   },
   {
@@ -31,7 +31,7 @@
   },
   {
     "topic": "Object Detection",
-    "count": 445,
+    "count": 442,
     "rank": 7
   },
   {
@@ -51,17 +51,17 @@
   },
   {
     "topic": "Pose Estimation",
-    "count": 235,
+    "count": 231,
     "rank": 11
   },
   {
     "topic": "Scene Understanding",
-    "count": 196,
+    "count": 199,
     "rank": 12
   },
   {
     "topic": "Video Understanding",
-    "count": 192,
+    "count": 175,
     "rank": 13
   },
   {
@@ -76,12 +76,12 @@
   },
   {
     "topic": "Object Tracking",
-    "count": 148,
+    "count": 149,
     "rank": 16
   },
   {
     "topic": "Action Recognition",
-    "count": 139,
+    "count": 142,
     "rank": 17
   },
   {
