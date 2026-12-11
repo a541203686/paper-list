@@ -2866,13 +2866,13 @@
   },
   {
     "topic": "Action Recognition",
-    "date": "2026-12-08",
-    "count": 3
+    "date": "2026-12-09",
+    "count": 6
   },
   {
     "topic": "Action Recognition",
-    "date": "2026-12-09",
-    "count": 5
+    "date": "2026-12-10",
+    "count": 4
   },
   {
     "topic": "Anomaly Detection",
@@ -12571,13 +12571,13 @@
   },
   {
     "topic": "Classification",
-    "date": "2026-12-08",
-    "count": 6
+    "date": "2026-12-09",
+    "count": 2
   },
   {
     "topic": "Classification",
-    "date": "2026-12-09",
-    "count": 1
+    "date": "2026-12-10",
+    "count": 4
   },
   {
     "topic": "Depth Estimation",
@@ -15456,13 +15456,13 @@
   },
   {
     "topic": "Depth Estimation",
-    "date": "2026-12-08",
-    "count": 1
+    "date": "2026-12-09",
+    "count": 4
   },
   {
     "topic": "Depth Estimation",
-    "date": "2026-12-09",
-    "count": 3
+    "date": "2026-12-10",
+    "count": 2
   },
   {
     "topic": "Diffusion Models",
@@ -15513,6 +15513,16 @@
     "topic": "Diffusion Models",
     "date": "2026-04-30",
     "count": 15
+  },
+  {
+    "topic": "Diffusion Models",
+    "date": "2026-12-09",
+    "count": 41
+  },
+  {
+    "topic": "Diffusion Models",
+    "date": "2026-12-10",
+    "count": 39
   },
   {
     "topic": "Graph Neural Networks",
@@ -21151,13 +21161,13 @@
   },
   {
     "topic": "Image Generation",
-    "date": "2026-12-08",
-    "count": 21
+    "date": "2026-12-09",
+    "count": 14
   },
   {
     "topic": "Image Generation",
-    "date": "2026-12-09",
-    "count": 14
+    "date": "2026-12-10",
+    "count": 8
   },
   {
     "topic": "LLM",
@@ -25786,12 +25796,12 @@
   },
   {
     "topic": "Neural Rendering",
-    "date": "2026-12-08",
-    "count": 13
+    "date": "2026-12-09",
+    "count": 12
   },
   {
     "topic": "Neural Rendering",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "count": 10
   },
   {
@@ -28926,13 +28936,13 @@
   },
   {
     "topic": "Object Detection",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "count": 6
   },
   {
     "topic": "Object Detection",
-    "date": "2026-12-09",
-    "count": 6
+    "date": "2026-12-10",
+    "count": 5
   },
   {
     "topic": "Object Tracking",
@@ -31291,12 +31301,12 @@
   },
   {
     "topic": "Object Tracking",
-    "date": "2026-12-08",
-    "count": 15
+    "date": "2026-12-09",
+    "count": 7
   },
   {
     "topic": "Object Tracking",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "count": 6
   },
   {
@@ -33681,12 +33691,12 @@
   },
   {
     "topic": "Optical Flow",
-    "date": "2026-12-08",
-    "count": 4
+    "date": "2026-12-09",
+    "count": 3
   },
   {
     "topic": "Optical Flow",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "count": 3
   },
   {
@@ -37051,13 +37061,13 @@
   },
   {
     "topic": "Pose Estimation",
-    "date": "2026-12-08",
-    "count": 4
+    "date": "2026-12-09",
+    "count": 3
   },
   {
     "topic": "Pose Estimation",
-    "date": "2026-12-09",
-    "count": 2
+    "date": "2026-12-10",
+    "count": 5
   },
   {
     "topic": "Reinforcement Learning",
@@ -42196,13 +42206,13 @@
   },
   {
     "topic": "Scene Understanding",
-    "date": "2026-12-08",
-    "count": 6
+    "date": "2026-12-09",
+    "count": 7
   },
   {
     "topic": "Scene Understanding",
-    "date": "2026-12-09",
-    "count": 7
+    "date": "2026-12-10",
+    "count": 8
   },
   {
     "topic": "Semantic Segmentation",
@@ -45406,13 +45416,13 @@
   },
   {
     "topic": "Semantic Segmentation",
-    "date": "2026-12-08",
-    "count": 10
+    "date": "2026-12-09",
+    "count": 8
   },
   {
     "topic": "Semantic Segmentation",
-    "date": "2026-12-09",
-    "count": 7
+    "date": "2026-12-10",
+    "count": 4
   },
   {
     "topic": "Transfer Learning",
@@ -48161,12 +48171,12 @@
   },
   {
     "topic": "Video Understanding",
-    "date": "2026-12-08",
-    "count": 33
+    "date": "2026-12-09",
+    "count": 27
   },
   {
     "topic": "Video Understanding",
-    "date": "2026-12-09",
-    "count": 24
+    "date": "2026-12-10",
+    "count": 28
   }
 ]
