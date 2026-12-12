@@ -1,102 +1,102 @@
 [
   {
-    "author": "Ahmed Bourouis",
-    "count": 4,
-    "rank": 1
-  },
-  {
-    "author": "Youngjoon Jeong",
-    "count": 3,
-    "rank": 2
-  },
-  {
     "author": "Khang Nguyen Quoc",
     "count": 2,
-    "rank": 3
+    "rank": 1
   },
   {
     "author": "Abhineet Kumar Pandey",
     "count": 2,
-    "rank": 4
-  },
-  {
-    "author": "Zhe Luo",
-    "count": 2,
-    "rank": 5
-  },
-  {
-    "author": "Longfei Liu",
-    "count": 2,
-    "rank": 6
+    "rank": 2
   },
   {
     "author": "Yiming Hao",
     "count": 2,
-    "rank": 7
-  },
-  {
-    "author": "Yue Li",
-    "count": 2,
-    "rank": 8
-  },
-  {
-    "author": "Xinyang Zhu",
-    "count": 2,
-    "rank": 9
+    "rank": 3
   },
   {
     "author": "Jiaju Yin",
     "count": 2,
-    "rank": 10
-  },
-  {
-    "author": "Seungjoo Lee",
-    "count": 2,
-    "rank": 11
-  },
-  {
-    "author": "Chayan Malkari",
-    "count": 2,
-    "rank": 12
-  },
-  {
-    "author": "Praval Gupta",
-    "count": 2,
-    "rank": 13
+    "rank": 4
   },
   {
     "author": "Zhengqing Wang",
     "count": 2,
-    "rank": 14
-  },
-  {
-    "author": "A. H. Abdul Hafez",
-    "count": 2,
-    "rank": 15
-  },
-  {
-    "author": "Hongyang Du",
-    "count": 2,
-    "rank": 16
+    "rank": 5
   },
   {
     "author": "Peiqi Wang",
     "count": 2,
+    "rank": 6
+  },
+  {
+    "author": "Naixuan Huang",
+    "count": 2,
+    "rank": 7
+  },
+  {
+    "author": "Rajeev Goel",
+    "count": 2,
+    "rank": 8
+  },
+  {
+    "author": "Ahmed Bourouis",
+    "count": 2,
+    "rank": 9
+  },
+  {
+    "author": "Jinglun Yu",
+    "count": 1,
+    "rank": 10
+  },
+  {
+    "author": "SangHun Im",
+    "count": 1,
+    "rank": 11
+  },
+  {
+    "author": "Divyaansh Mertia",
+    "count": 1,
+    "rank": 12
+  },
+  {
+    "author": "Baichen Fan",
+    "count": 1,
+    "rank": 13
+  },
+  {
+    "author": "Peiran Peng",
+    "count": 1,
+    "rank": 14
+  },
+  {
+    "author": "Zhe Luo",
+    "count": 1,
+    "rank": 15
+  },
+  {
+    "author": "Jeffrey Liu",
+    "count": 1,
+    "rank": 16
+  },
+  {
+    "author": "Prithivraj Selvakumar",
+    "count": 1,
     "rank": 17
   },
   {
-    "author": "Bin Liu",
-    "count": 2,
+    "author": "Gerard Villarroya-Piqué",
+    "count": 1,
     "rank": 18
   },
   {
-    "author": "Asvin Kumar Venkataramanan",
-    "count": 2,
+    "author": "Jianxing Chen",
+    "count": 1,
     "rank": 19
   },
   {
-    "author": "Giovanni S. Franco",
-    "count": 2,
+    "author": "Risa Shinoda",
+    "count": 1,
     "rank": 20
   }
 ]

@@ -1,10 +1,10 @@
 ## 姿态估计 (Pose Estimation)
 
-总论文数: **1857**
+总论文数: **1854**
 
 ## 月度归档
 
-- [2026-12](Pose_Estimation/2026-12.md) (8 papers)
+- [2026-12](Pose_Estimation/2026-12.md) (5 papers)
 - [2026-04](Pose_Estimation/2026-04.md) (39 papers)
 - [2026-03](Pose_Estimation/2026-03.md) (83 papers)
 - [2026-02](Pose_Estimation/2026-02.md) (59 papers)
