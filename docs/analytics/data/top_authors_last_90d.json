@@ -1,101 +1,101 @@
 [
   {
-    "author": "Ruizhe Ou",
-    "count": 3,
-    "rank": 1
-  },
-  {
     "author": "Michael Holm",
     "count": 2,
-    "rank": 2
+    "rank": 1
   },
   {
     "author": "Johannes Theodoridis",
     "count": 2,
+    "rank": 2
+  },
+  {
+    "author": "Gatien Chenu",
+    "count": 2,
     "rank": 3
   },
   {
-    "author": "Yixuan Li",
+    "author": "Michele Antonazzi",
     "count": 2,
     "rank": 4
   },
   {
-    "author": "Mayur S. Gowda",
+    "author": "Yixuan Li",
     "count": 2,
     "rank": 5
   },
   {
-    "author": "Chen Zhao",
+    "author": "Jing Gao",
     "count": 2,
     "rank": 6
   },
   {
-    "author": "Kun Wang",
+    "author": "Chen Zhao",
     "count": 2,
     "rank": 7
   },
   {
-    "author": "Kamalesh Panda",
-    "count": 1,
+    "author": "Kun Wang",
+    "count": 2,
     "rank": 8
   },
   {
-    "author": "Shivam Zample",
-    "count": 1,
+    "author": "Yidong Huang",
+    "count": 2,
     "rank": 9
   },
   {
-    "author": "Donggyun Ryu",
+    "author": "Muhammad Waqar Iqbal",
     "count": 1,
     "rank": 10
   },
   {
-    "author": "Valery Parfenov",
+    "author": "Shubham Dokania",
     "count": 1,
     "rank": 11
   },
   {
-    "author": "Zhen Gao",
+    "author": "Kamalesh Panda",
     "count": 1,
     "rank": 12
   },
   {
-    "author": "Zheng Gao",
+    "author": "Shivam Zample",
     "count": 1,
     "rank": 13
   },
   {
-    "author": "Chengfeng Liu",
+    "author": "Donggyun Ryu",
     "count": 1,
     "rank": 14
   },
   {
-    "author": "Rawda Alsamahi",
+    "author": "Maoxun Yuan",
     "count": 1,
     "rank": 15
   },
   {
-    "author": "Çağlayan Can Çakırgöz",
+    "author": "Raphael Walcher",
     "count": 1,
     "rank": 16
   },
   {
-    "author": "Duc Thanh Nguyen",
+    "author": "Changyu Gu",
     "count": 1,
     "rank": 17
   },
   {
-    "author": "Qianying Liu",
+    "author": "Jingzhou Chen",
     "count": 1,
     "rank": 18
   },
   {
-    "author": "Ge Zhang",
+    "author": "FatemehSadat Seyedmomeni",
     "count": 1,
     "rank": 19
   },
   {
-    "author": "Luca Drole",
+    "author": "Luca Lusvarghi",
     "count": 1,
     "rank": 20
   }

@@ -2867,7 +2867,12 @@
   {
     "topic": "Action Recognition",
     "date": "2026-12-14",
-    "count": 6
+    "count": 8
+  },
+  {
+    "topic": "Action Recognition",
+    "date": "2026-12-15",
+    "count": 5
   },
   {
     "topic": "Anomaly Detection",
@@ -12566,13 +12571,13 @@
   },
   {
     "topic": "Classification",
-    "date": "2026-12-13",
-    "count": 1
+    "date": "2026-12-14",
+    "count": 3
   },
   {
     "topic": "Classification",
-    "date": "2026-12-14",
-    "count": 3
+    "date": "2026-12-15",
+    "count": 2
   },
   {
     "topic": "Depth Estimation",
@@ -15451,12 +15456,12 @@
   },
   {
     "topic": "Depth Estimation",
-    "date": "2026-12-13",
-    "count": 2
+    "date": "2026-12-14",
+    "count": 4
   },
   {
     "topic": "Depth Estimation",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "count": 4
   },
   {
@@ -21146,13 +21151,13 @@
   },
   {
     "topic": "Image Generation",
-    "date": "2026-12-13",
-    "count": 7
+    "date": "2026-12-14",
+    "count": 13
   },
   {
     "topic": "Image Generation",
-    "date": "2026-12-14",
-    "count": 10
+    "date": "2026-12-15",
+    "count": 11
   },
   {
     "topic": "LLM",
@@ -28911,12 +28916,12 @@
   },
   {
     "topic": "Object Detection",
-    "date": "2026-12-13",
-    "count": 2
+    "date": "2026-12-14",
+    "count": 6
   },
   {
     "topic": "Object Detection",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "count": 6
   },
   {
@@ -31276,12 +31281,12 @@
   },
   {
     "topic": "Object Tracking",
-    "date": "2026-12-13",
-    "count": 6
+    "date": "2026-12-14",
+    "count": 10
   },
   {
     "topic": "Object Tracking",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "count": 10
   },
   {
@@ -33666,8 +33671,8 @@
   },
   {
     "topic": "Optical Flow",
-    "date": "2026-12-13",
-    "count": 3
+    "date": "2026-12-15",
+    "count": 2
   },
   {
     "topic": "Pose Estimation",
@@ -37031,13 +37036,13 @@
   },
   {
     "topic": "Pose Estimation",
-    "date": "2026-12-13",
-    "count": 1
+    "date": "2026-12-14",
+    "count": 7
   },
   {
     "topic": "Pose Estimation",
-    "date": "2026-12-14",
-    "count": 7
+    "date": "2026-12-15",
+    "count": 4
   },
   {
     "topic": "Reinforcement Learning",
@@ -42176,13 +42181,13 @@
   },
   {
     "topic": "Scene Understanding",
-    "date": "2026-12-13",
-    "count": 3
+    "date": "2026-12-14",
+    "count": 1
   },
   {
     "topic": "Scene Understanding",
-    "date": "2026-12-14",
-    "count": 1
+    "date": "2026-12-15",
+    "count": 7
   },
   {
     "topic": "Semantic Segmentation",
@@ -45386,13 +45391,13 @@
   },
   {
     "topic": "Semantic Segmentation",
-    "date": "2026-12-13",
-    "count": 2
+    "date": "2026-12-14",
+    "count": 7
   },
   {
     "topic": "Semantic Segmentation",
-    "date": "2026-12-14",
-    "count": 6
+    "date": "2026-12-15",
+    "count": 11
   },
   {
     "topic": "Transfer Learning",
