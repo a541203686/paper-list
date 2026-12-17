@@ -1,97 +1,97 @@
 [
   {
     "topic": "LLM",
-    "count": 4304,
+    "count": 4273,
     "rank": 1
   },
   {
     "topic": "Transfer Learning",
-    "count": 2998,
+    "count": 2978,
     "rank": 2
   },
   {
     "topic": "Reinforcement Learning",
-    "count": 2145,
+    "count": 2124,
     "rank": 3
   },
   {
     "topic": "Image Generation",
-    "count": 1089,
+    "count": 1079,
     "rank": 4
   },
   {
     "topic": "Graph Neural Networks",
-    "count": 523,
+    "count": 521,
     "rank": 5
   },
   {
     "topic": "Anomaly Detection",
-    "count": 516,
+    "count": 512,
     "rank": 6
   },
   {
     "topic": "Object Detection",
-    "count": 479,
+    "count": 477,
     "rank": 7
   },
   {
-    "topic": "Semantic Segmentation",
-    "count": 418,
+    "topic": "Classification",
+    "count": 415,
     "rank": 8
   },
   {
-    "topic": "Classification",
-    "count": 416,
+    "topic": "Semantic Segmentation",
+    "count": 413,
     "rank": 9
   },
   {
     "topic": "Audio Processing",
-    "count": 333,
+    "count": 331,
     "rank": 10
   },
   {
     "topic": "Pose Estimation",
-    "count": 262,
+    "count": 255,
     "rank": 11
   },
   {
     "topic": "Scene Understanding",
-    "count": 213,
+    "count": 214,
     "rank": 12
-  },
-  {
-    "topic": "Action Recognition",
-    "count": 168,
-    "rank": 13
-  },
-  {
-    "topic": "Depth Estimation",
-    "count": 166,
-    "rank": 14
   },
   {
     "topic": "Diffusion Models",
     "count": 166,
+    "rank": 13
+  },
+  {
+    "topic": "Depth Estimation",
+    "count": 163,
+    "rank": 14
+  },
+  {
+    "topic": "Action Recognition",
+    "count": 158,
     "rank": 15
   },
   {
-    "topic": "Object Tracking",
-    "count": 157,
+    "topic": "Video Understanding",
+    "count": 153,
     "rank": 16
+  },
+  {
+    "topic": "Object Tracking",
+    "count": 151,
+    "rank": 17
   },
   {
     "topic": "Multimodal",
     "count": 124,
-    "rank": 17
-  },
-  {
-    "topic": "Video Understanding",
-    "count": 118,
     "rank": 18
   },
   {
     "topic": "Optical Flow",
-    "count": 89,
+    "count": 88,
     "rank": 19
   },
   {
