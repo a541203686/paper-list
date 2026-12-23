@@ -1,42 +1,7 @@
 [
   {
-    "topic": "Video Understanding",
+    "topic": "Classification",
     "count": 8,
     "rank": 1
-  },
-  {
-    "topic": "Image Generation",
-    "count": 5,
-    "rank": 2
-  },
-  {
-    "topic": "Semantic Segmentation",
-    "count": 4,
-    "rank": 3
-  },
-  {
-    "topic": "Object Detection",
-    "count": 3,
-    "rank": 4
-  },
-  {
-    "topic": "Object Tracking",
-    "count": 2,
-    "rank": 5
-  },
-  {
-    "topic": "Scene Understanding",
-    "count": 2,
-    "rank": 6
-  },
-  {
-    "topic": "Classification",
-    "count": 1,
-    "rank": 7
-  },
-  {
-    "topic": "Action Recognition",
-    "count": 1,
-    "rank": 8
   }
 ]

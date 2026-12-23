@@ -1,102 +1,42 @@
 [
   {
-    "author": "Zhongliang Yu",
-    "count": 2,
+    "author": "Nicholas Ganino",
+    "count": 1,
     "rank": 1
   },
   {
-    "author": "Zhu Xu",
-    "count": 2,
+    "author": "Bangwei Guo",
+    "count": 1,
     "rank": 2
   },
   {
-    "author": "Gang Min Kim",
+    "author": "Caio F. Deberaldini Netto",
     "count": 1,
     "rank": 3
   },
   {
-    "author": "Faisal Ahmed",
+    "author": "Paolo Baglioni",
     "count": 1,
     "rank": 4
   },
   {
-    "author": "Deepank Kumar Singh",
+    "author": "Tuba Jameel",
     "count": 1,
     "rank": 5
   },
   {
-    "author": "Azka Rehman",
+    "author": "Yazan Alshoibi",
     "count": 1,
     "rank": 6
   },
   {
-    "author": "RenJie Shen",
+    "author": "Chengxiang Huang",
     "count": 1,
     "rank": 7
   },
   {
-    "author": "Shota Shinjo",
+    "author": "Jaehyeong Jeon",
     "count": 1,
     "rank": 8
-  },
-  {
-    "author": "Taiping Liu",
-    "count": 1,
-    "rank": 9
-  },
-  {
-    "author": "Zhiying Du",
-    "count": 1,
-    "rank": 10
-  },
-  {
-    "author": "Hai Wang",
-    "count": 1,
-    "rank": 11
-  },
-  {
-    "author": "Tingfeng Hu",
-    "count": 1,
-    "rank": 12
-  },
-  {
-    "author": "Xiaoran Xu",
-    "count": 1,
-    "rank": 13
-  },
-  {
-    "author": "Chenyang Wang",
-    "count": 1,
-    "rank": 14
-  },
-  {
-    "author": "Qingzheng Xu",
-    "count": 1,
-    "rank": 15
-  },
-  {
-    "author": "Jiahui He",
-    "count": 1,
-    "rank": 16
-  },
-  {
-    "author": "Xiaopeng Lin",
-    "count": 1,
-    "rank": 17
-  },
-  {
-    "author": "Daiqing Wu",
-    "count": 1,
-    "rank": 18
-  },
-  {
-    "author": "Yansong Bai",
-    "count": 1,
-    "rank": 19
-  },
-  {
-    "author": "Tingfeng Xian",
-    "count": 1,
-    "rank": 20
   }
 ]

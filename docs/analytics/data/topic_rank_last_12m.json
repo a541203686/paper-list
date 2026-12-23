@@ -1,62 +1,62 @@
 [
   {
     "topic": "LLM",
-    "count": 4135,
+    "count": 4126,
     "rank": 1
   },
   {
     "topic": "Transfer Learning",
-    "count": 2849,
+    "count": 2813,
     "rank": 2
   },
   {
     "topic": "Reinforcement Learning",
-    "count": 2030,
+    "count": 2013,
     "rank": 3
   },
   {
     "topic": "Image Generation",
-    "count": 1013,
+    "count": 1002,
     "rank": 4
   },
   {
     "topic": "Anomaly Detection",
-    "count": 494,
+    "count": 492,
     "rank": 5
   },
   {
     "topic": "Graph Neural Networks",
-    "count": 491,
+    "count": 482,
     "rank": 6
   },
   {
     "topic": "Object Detection",
-    "count": 458,
+    "count": 448,
     "rank": 7
   },
   {
     "topic": "Classification",
-    "count": 403,
+    "count": 409,
     "rank": 8
   },
   {
     "topic": "Semantic Segmentation",
-    "count": 398,
+    "count": 392,
     "rank": 9
   },
   {
     "topic": "Audio Processing",
-    "count": 325,
+    "count": 323,
     "rank": 10
   },
   {
     "topic": "Pose Estimation",
-    "count": 241,
+    "count": 240,
     "rank": 11
   },
   {
     "topic": "Scene Understanding",
-    "count": 201,
+    "count": 197,
     "rank": 12
   },
   {
@@ -66,22 +66,22 @@
   },
   {
     "topic": "Depth Estimation",
-    "count": 155,
+    "count": 151,
     "rank": 14
   },
   {
     "topic": "Action Recognition",
-    "count": 145,
+    "count": 141,
     "rank": 15
   },
   {
     "topic": "Object Tracking",
-    "count": 135,
+    "count": 130,
     "rank": 16
   },
   {
     "topic": "Video Understanding",
-    "count": 126,
+    "count": 118,
     "rank": 17
   },
   {

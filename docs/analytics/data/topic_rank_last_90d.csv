@@ -1,9 +1,2 @@
 topic,count,rank
-Video Understanding,8,1
-Image Generation,5,2
-Semantic Segmentation,4,3
-Object Detection,3,4
-Object Tracking,2,5
-Scene Understanding,2,6
-Classification,1,7
-Action Recognition,1,8
+Classification,8,1
