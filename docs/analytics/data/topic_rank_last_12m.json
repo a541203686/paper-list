@@ -1,42 +1,42 @@
 [
   {
     "topic": "LLM",
-    "count": 4126,
+    "count": 4093,
     "rank": 1
   },
   {
     "topic": "Transfer Learning",
-    "count": 2813,
+    "count": 2786,
     "rank": 2
   },
   {
     "topic": "Reinforcement Learning",
-    "count": 2013,
+    "count": 1994,
     "rank": 3
   },
   {
     "topic": "Image Generation",
-    "count": 1002,
+    "count": 1018,
     "rank": 4
   },
   {
     "topic": "Anomaly Detection",
-    "count": 492,
+    "count": 491,
     "rank": 5
   },
   {
     "topic": "Graph Neural Networks",
-    "count": 482,
+    "count": 480,
     "rank": 6
   },
   {
     "topic": "Object Detection",
-    "count": 448,
+    "count": 451,
     "rank": 7
   },
   {
     "topic": "Classification",
-    "count": 409,
+    "count": 410,
     "rank": 8
   },
   {
@@ -51,12 +51,12 @@
   },
   {
     "topic": "Pose Estimation",
-    "count": 240,
+    "count": 243,
     "rank": 11
   },
   {
     "topic": "Scene Understanding",
-    "count": 197,
+    "count": 200,
     "rank": 12
   },
   {
@@ -66,17 +66,17 @@
   },
   {
     "topic": "Depth Estimation",
-    "count": 151,
+    "count": 153,
     "rank": 14
   },
   {
     "topic": "Action Recognition",
-    "count": 141,
+    "count": 147,
     "rank": 15
   },
   {
     "topic": "Object Tracking",
-    "count": 130,
+    "count": 139,
     "rank": 16
   },
   {
@@ -86,12 +86,12 @@
   },
   {
     "topic": "Multimodal",
-    "count": 116,
+    "count": 114,
     "rank": 18
   },
   {
     "topic": "Optical Flow",
-    "count": 81,
+    "count": 84,
     "rank": 19
   },
   {
