@@ -191,7 +191,7 @@
   {
     "topic": "Action Recognition",
     "date": "2026-12",
-    "total": 6,
+    "total": 5,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -758,7 +758,7 @@
   {
     "topic": "Classification",
     "date": "2026-12",
-    "total": 9,
+    "total": 7,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -1339,7 +1339,7 @@
   {
     "topic": "Image Generation",
     "date": "2026-12",
-    "total": 19,
+    "total": 13,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -1920,7 +1920,7 @@
   {
     "topic": "Object Detection",
     "date": "2026-12",
-    "total": 7,
+    "total": 5,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -2116,7 +2116,7 @@
   {
     "topic": "Object Tracking",
     "date": "2026-12",
-    "total": 9,
+    "total": 12,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -2312,7 +2312,7 @@
   {
     "topic": "Optical Flow",
     "date": "2026-12",
-    "total": 3,
+    "total": 5,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -2508,7 +2508,7 @@
   {
     "topic": "Pose Estimation",
     "date": "2026-12",
-    "total": 6,
+    "total": 8,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -2886,7 +2886,7 @@
   {
     "topic": "Scene Understanding",
     "date": "2026-12",
-    "total": 5,
+    "total": 11,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -3260,5 +3260,12 @@
     "total": 118,
     "code_covered": 0,
     "code_coverage": 0.0
+  },
+  {
+    "topic": "Video Understanding",
+    "date": "2026-12",
+    "total": 20,
+    "code_covered": 1,
+    "code_coverage": 0.05
   }
 ]
