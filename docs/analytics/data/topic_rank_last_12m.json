@@ -16,7 +16,7 @@
   },
   {
     "topic": "Image Generation",
-    "count": 997,
+    "count": 991,
     "rank": 4
   },
   {
@@ -36,12 +36,12 @@
   },
   {
     "topic": "Classification",
-    "count": 404,
+    "count": 398,
     "rank": 8
   },
   {
     "topic": "Semantic Segmentation",
-    "count": 388,
+    "count": 389,
     "rank": 9
   },
   {
@@ -51,12 +51,12 @@
   },
   {
     "topic": "Pose Estimation",
-    "count": 240,
+    "count": 238,
     "rank": 11
   },
   {
     "topic": "Scene Understanding",
-    "count": 202,
+    "count": 197,
     "rank": 12
   },
   {
@@ -66,22 +66,22 @@
   },
   {
     "topic": "Depth Estimation",
-    "count": 152,
+    "count": 150,
     "rank": 14
   },
   {
     "topic": "Action Recognition",
-    "count": 143,
+    "count": 139,
     "rank": 15
   },
   {
-    "topic": "Object Tracking",
-    "count": 142,
+    "topic": "Video Understanding",
+    "count": 137,
     "rank": 16
   },
   {
-    "topic": "Video Understanding",
-    "count": 138,
+    "topic": "Object Tracking",
+    "count": 135,
     "rank": 17
   },
   {
@@ -91,12 +91,12 @@
   },
   {
     "topic": "Optical Flow",
-    "count": 86,
+    "count": 84,
     "rank": 19
   },
   {
     "topic": "Neural Rendering",
-    "count": 69,
+    "count": 77,
     "rank": 20
   }
 ]

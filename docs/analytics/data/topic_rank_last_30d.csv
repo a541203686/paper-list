@@ -1,12 +1,13 @@
 topic,count,rank
-Video Understanding,20,1
-Image Generation,13,2
-Object Tracking,12,3
-Scene Understanding,11,4
-Pose Estimation,8,5
-Classification,7,6
-Object Detection,5,7
-Action Recognition,5,8
-Optical Flow,5,9
-Depth Estimation,4,10
-Semantic Segmentation,3,11
+Video Understanding,19,1
+Neural Rendering,8,2
+Image Generation,7,3
+Pose Estimation,6,4
+Scene Understanding,6,5
+Object Detection,5,6
+Object Tracking,5,7
+Semantic Segmentation,4,8
+Optical Flow,3,9
+Depth Estimation,2,10
+Classification,1,11
+Action Recognition,1,12
